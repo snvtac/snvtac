@@ -43,78 +43,31 @@ legible
 
 Organizations and ecosystems I have contributed to:
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <a href="https://github.com/finalroundai">
-        <img src="https://avatars.githubusercontent.com/u/140989480?s=64&v=4" width="36" height="36" alt="@finalroundai" />
-      </a>
-      <br />
-      <strong><a href="https://github.com/finalroundai">@finalroundai</a></strong>
-      <br />
-      <sub>product surfaces, automation, workflow glue</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/anthropics">
-        <img src="https://avatars.githubusercontent.com/u/76263028?s=64&v=4" width="36" height="36" alt="@anthropics" />
-      </a>
-      <br />
-      <strong><a href="https://github.com/anthropics">@anthropics</a></strong>
-      <br />
-      <sub>AI systems and agent-facing interfaces</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/OpenBMB">
-        <img src="https://avatars.githubusercontent.com/u/89920203?s=64&v=4" width="36" height="36" alt="@OpenBMB" />
-      </a>
-      <br />
-      <strong><a href="https://github.com/OpenBMB">@OpenBMB</a></strong>
-      <br />
-      <sub>open-source AI infra and model ecosystem</sub>
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://avatars.githubusercontent.com/u/140989480?s=64&v=4" width="18" height="18" alt="@finalroundai" />&nbsp;
+  <strong><a href="https://github.com/finalroundai">@finalroundai</a></strong> -> product surfaces, automation, workflow glue<br />
+  <img src="https://avatars.githubusercontent.com/u/76263028?s=64&v=4" width="18" height="18" alt="@anthropics" />&nbsp;
+  <strong><a href="https://github.com/anthropics">@anthropics</a></strong> -> AI systems and agent-facing interfaces<br />
+  <img src="https://avatars.githubusercontent.com/u/89920203?s=64&v=4" width="18" height="18" alt="@OpenBMB" />&nbsp;
+  <strong><a href="https://github.com/OpenBMB">@OpenBMB</a></strong> -> open-source AI infra and model ecosystem
+</p>
 
 Project list:
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="26" height="26" alt="@microsoft" />
-      <strong><a href="https://github.com/microsoft/pg_durable">microsoft/pg_durable</a></strong>
-      <sub>-> PostgreSQL durable execution</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://avatars.githubusercontent.com/u/3311384?v=4" width="26" height="26" alt="@edwardkim" />
-      <strong><a href="https://github.com/edwardkim/rhwp">edwardkim/rhwp</a></strong>
-      <sub>-> Rust / WASM HWP viewer and editor</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://avatars.githubusercontent.com/u/279911312?v=4" width="26" height="26" alt="@bookorbit" />
-      <strong><a href="https://github.com/bookorbit/bookorbit">bookorbit/bookorbit</a></strong>
-      <sub>-> reading space and EPUB workflows</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://avatars.githubusercontent.com/u/137048761?v=4" width="26" height="26" alt="@DietrichGebert" />
-      <strong><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a></strong>
-      <sub>-> agent workflow hooks</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <img src="https://avatars.githubusercontent.com/u/89920203?v=4" width="26" height="26" alt="@OpenBMB" />
-      <strong><a href="https://github.com/OpenBMB/PilotDeck">OpenBMB/PilotDeck</a></strong>
-      <sub>-> agent productivity platform</sub>
-    </td>
-    <td width="50%" valign="top">
-      <img src="https://avatars.githubusercontent.com/u/108547162?v=4" width="26" height="26" alt="@vercel-labs" />
-      <strong><a href="https://github.com/vercel-labs/agent-browser">vercel-labs/agent-browser</a></strong>
-      <sub>-> browser automation CLI</sub>
-    </td>
-  </tr>
-</table>
+<p>
+  <img src="https://avatars.githubusercontent.com/u/6154722?v=4" width="18" height="18" alt="@microsoft" />&nbsp;
+  <strong><a href="https://github.com/microsoft/pg_durable">microsoft/pg_durable</a></strong> -> PostgreSQL durable execution<br />
+  <img src="https://avatars.githubusercontent.com/u/3311384?v=4" width="18" height="18" alt="@edwardkim" />&nbsp;
+  <strong><a href="https://github.com/edwardkim/rhwp">edwardkim/rhwp</a></strong> -> Rust / WASM HWP viewer and editor<br />
+  <img src="https://avatars.githubusercontent.com/u/279911312?v=4" width="18" height="18" alt="@bookorbit" />&nbsp;
+  <strong><a href="https://github.com/bookorbit/bookorbit">bookorbit/bookorbit</a></strong> -> reading space and EPUB workflows<br />
+  <img src="https://avatars.githubusercontent.com/u/137048761?v=4" width="18" height="18" alt="@DietrichGebert" />&nbsp;
+  <strong><a href="https://github.com/DietrichGebert/ponytail">DietrichGebert/ponytail</a></strong> -> agent workflow hooks<br />
+  <img src="https://avatars.githubusercontent.com/u/89920203?v=4" width="18" height="18" alt="@OpenBMB" />&nbsp;
+  <strong><a href="https://github.com/OpenBMB/PilotDeck">OpenBMB/PilotDeck</a></strong> -> agent productivity platform<br />
+  <img src="https://avatars.githubusercontent.com/u/108547162?v=4" width="18" height="18" alt="@vercel-labs" />&nbsp;
+  <strong><a href="https://github.com/vercel-labs/agent-browser">vercel-labs/agent-browser</a></strong> -> browser automation CLI
+</p>
 
 ### ./stack
 
