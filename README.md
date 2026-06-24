@@ -43,14 +43,37 @@ legible
 
 Organizations and ecosystems I have contributed to:
 
-<p>
-  <img src="https://avatars.githubusercontent.com/u/140989480?s=64&v=4" width="18" height="18" alt="@finalroundai" />&nbsp;
-  <strong><a href="https://github.com/finalroundai">@finalroundai</a></strong> -> product surfaces, automation, workflow glue<br />
-  <img src="https://avatars.githubusercontent.com/u/76263028?s=64&v=4" width="18" height="18" alt="@anthropics" />&nbsp;
-  <strong><a href="https://github.com/anthropics">@anthropics</a></strong> -> AI systems and agent-facing interfaces<br />
-  <img src="https://avatars.githubusercontent.com/u/89920203?s=64&v=4" width="18" height="18" alt="@OpenBMB" />&nbsp;
-  <strong><a href="https://github.com/OpenBMB">@OpenBMB</a></strong> -> open-source AI infra and model ecosystem
-</p>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/finalroundai">
+        <img src="https://avatars.githubusercontent.com/u/140989480?s=64&v=4" width="36" height="36" alt="@finalroundai" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/finalroundai">@finalroundai</a></strong>
+      <br />
+      <sub>product surfaces, automation, workflow glue</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/anthropics">
+        <img src="https://avatars.githubusercontent.com/u/76263028?s=64&v=4" width="36" height="36" alt="@anthropics" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/anthropics">@anthropics</a></strong>
+      <br />
+      <sub>AI systems and agent-facing interfaces</sub>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/OpenBMB">
+        <img src="https://avatars.githubusercontent.com/u/89920203?s=64&v=4" width="36" height="36" alt="@OpenBMB" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/OpenBMB">@OpenBMB</a></strong>
+      <br />
+      <sub>open-source AI infra and model ecosystem</sub>
+    </td>
+  </tr>
+</table>
 
 Project list:
 
